@@ -1,0 +1,599 @@
+nav {
+  background: #1e3a8a;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+}
+
+.hero-content p {
+    font-size: 20px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.hero img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 0 30px #00bfff;
+    transition: 0.5s;
+}
+
+.hero img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 50px #00bfff;
+}
+.special {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.special h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+    padding: 25px;
+    border-radius: 20px;
+    background: #1e3a8a;
+    color: white;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.card h3 {
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 15px;
+}
+.special {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.special h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+    padding: 30px 20px;
+    background: rgba(30, 58, 138, 0.9);
+    color: white;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 10px 30px rgba(0, 191, 255, 0.5);
+}
+
+.icon {
+    font-size: 45px;
+}
+
+.card h3 {
+    font-size: 21px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+.memories {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.memories h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.memories p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.memory {
+    width: 280px;
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    transition: 0.4s;
+}
+
+.memory:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+.memory img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.memory h3 {
+    color: #1e3a8a;
+}
+.journey {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.journey h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.timeline {
+    max-width: 700px;
+    margin: 50px auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #1e3a8a;
+}
+
+.timeline-item {
+    background: white;
+    padding: 20px;
+    margin: 30px 0;
+    border-radius: 15px;
+    position: relative;
+    width: 45%;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.timeline-item:nth-child(even) {
+    margin-left: 55%;
+}
+
+.timeline-item span {
+    font-size: 35px;
+}
+
+.timeline-item h3 {
+    color: #1e3a8a;
+}
+.quiz {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.quiz h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.question {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.question button {
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background: #1e3a8a;
+    color: white;
+}
+
+.question button:hover {
+    transform: scale(1.08);
+}
+
+#quiz-result {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+.message {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.message h2 {
+    font-size: 38px;
+    margin-bottom: 40px;
+}
+
+.envelope {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.heart {
+    font-size: 60px;
+}
+
+.envelope h3 {
+    color: #1e3a8a;
+}
+
+.envelope p {
+    line-height: 1.7;
+}
+
+.message button {
+    margin-top: 30px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #1e3a8a;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.message button:hover {
+    transform: scale(1.08);
+}
+
+.secret-text {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+.music {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.music h2 {
+    font-size: 38px;
+}
+
+.music p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.music audio {
+    width: 300px;
+}
+.surprise {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.surprise h2 {
+    font-size: 38px;
+}
+
+.gift {
+    font-size: 100px;
+    margin: 30px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.gift:hover {
+    transform: scale(1.2) rotate(5deg);
+}
+
+.surprise button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #1e3a8a;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.gift-message {
+    display: none;
+    max-width: 550px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    animation: surprise 1s ease;
+}
+
+.gift-message h2 {
+    color: #1e3a8a;
+}
+
+@keyframes surprise {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Animated headings */
+h1, h2 {
+    animation: fadeIn 1.5s ease;
+}
+
+/* Floating hearts */
+.heart {
+    animation: floatHeart 2s infinite ease-in-out;
+}
+
+/* Button animation */
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+/* Photo animation */
+.hero img {
+    animation: photoGlow 3s infinite alternate;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating heart animation */
+@keyframes floatHeart {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Photo glow */
+@keyframes photoGlow {
+    from {
+        box-shadow: 0 0 15px #00bfff;
+    }
+
+    to {
+        box-shadow: 0 0 45px #00bfff;
+    }
+}
+.floating-hearts span {
+    position: fixed;
+    bottom: -50px;
+    font-size: 25px;
+    animation: hearts 6s linear infinite;
+    z-index: 10;
+}
+
+.floating-hearts span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.floating-hearts span:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.floating-hearts span:nth-child(3) {
+    left: 50%;
+    animation-delay: 1s;
+}
+
+.floating-hearts span:nth-child(4) {
+    left: 70%;
+    animation-delay: 3s;
+}
+
+.floating-hearts span:nth-child(5) {
+    left: 90%;
+    animation-delay: 4s;
+}
+
+@keyframes hearts {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+@media (max-width: 768px) {
+
+    /* Navigation */
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    /* Home */
+    .hero {
+        flex-direction: column;
+        min-height: 90vh;
+        gap: 25px;
+        padding: 30px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero img {
+        width: 220px;
+        height: 220px;
+    }
+
+    /* Special Cards */
+    .card {
+        width: 80%;
+        max-width: 280px;
+    }
+
+    /* Memories */
+    .memory {
+        width: 85%;
+        max-width: 300px;
+    }
+
+    .memory img {
+        height: 230px;
+    }
+
+    /* Timeline */
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even) {
+        width: 80%;
+        margin: 25px 0 25px 40px;
+    }
+
+    /* Quiz */
+    .question {
+        width: 85%;
+        padding: 20px;
+    }
+
+    .question button {
+        width: 90%;
+        margin: 6px;
+    }
+
+    /* Music */
+    .music audio {
+        width: 90%;
+    }
+
+    /* Headings */
+    .special h2,
+    .memories h2,
+    .journey h2,
+    .quiz h2,
+    .message h2,
+    .music h2,
+    .surprise h2 {
+        font-size: 28px;
+    }
+
+}
